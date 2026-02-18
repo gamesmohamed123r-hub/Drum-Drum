@@ -69,3 +69,37 @@ body {
   box-shadow: 0 0 20px #ffc600; /* Increased glow */
   background: rgba(0, 0, 0, 0.8);
 }
+
+
+/* Media Query for tablets and mobile phones */
+@media (max-width: 1024px) {
+  
+  /* 1. Stop the buttons from disappearing off the side */
+  .keys {
+    flex-wrap: wrap;       /* Allows buttons to move to a new line */
+    padding: 100px 20px;   /* Adds space for the top button and edges */
+    height: auto;          /* Let the page grow vertically */
+  }
+
+  /* 2. Make the buttons fit better on small screens */
+  .key {
+    width: 85px;           /* Slightly smaller width */
+    margin: 10px;          /* Even spacing */
+    flex: 0 1 auto;        /* Let them size naturally */
+  }
+
+  /* 3. Bring the notes box back from 900px to the center */
+  .messages {
+    left: 50% !important;  /* Force it to center */
+    transform: translateX(-50%); /* Align it perfectly */
+    width: 90%;            /* Don't let it be wider than the phone */
+    max-width: 350px;
+    top: 80px;             /* Position it below your toggle button */
+  }
+
+  /* 4. Ensure the toggle button is easy to see */
+  #shownote {
+    left: 20px;
+    top: 20px;
+  }
+}
