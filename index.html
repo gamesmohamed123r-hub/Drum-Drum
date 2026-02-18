@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>DrumDrum</title>
+    <!-- google fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
+    />
+    <!-- bootstrap css -->
+    <link rel="stylesheet" href="css/bootstrap.min.css" />
+    <!-- animate wow css -->
+    <link rel="stylesheet" href="css/animate.min.css" />
+    <!-- link  main css -->
+    <link rel="stylesheet" href="css/main.css" />
+  </head>
+  <body>
+                                                <!-- first box messages -->
+    <div class="messages">
+      <h3 style="color: rgb(93, 19, 106);">you can try this sounds</h3><br>
+      <p style="color: red;">D — S — J — S — D — D — J — S</p>
+      <p style="color: rgb(24, 24, 15);">D — S — J — F — F — F — F — G</p>
+      <p style="color: rgb(255, 0, 0);">D — J — S — S — D — D — J — S — D — S — J — S — D — D — J — G</p>
+    </div>
+    <button id="shownote" class="btn btn-light">
+      see some notes
+    </button>
+
+                                                    <!-- the drum button -->                                          
+       <div class="keys">
+                                          <!-- div.key[data-key]*9>kbd+span.sound -->
+           <div class="key" data-key="97" onclick="cclick(this)"><kbd>A</kbd>
+            <span class="sound">clap</span>
+          </div>
+           <div class="key" data-key="115" onclick="cclick(this)"><kbd>S</kbd>
+            <span class="sound">hihat</span>
+          </div>
+           <div class="key" data-key="100" onclick="cclick(this)"><kbd>D</kbd>
+            <span class="sound">kick</span>
+          </div>
+           <div class="key" data-key="102" onclick="cclick(this)"><kbd>F</kbd>
+            <span class="sound">openhat</span>
+          </div>
+           <div class="key" data-key="103" onclick="cclick(this)"><kbd>G</kbd>
+            <span class="sound">boom</span>
+          </div>
+           <div class="key" data-key="104" onclick="cclick(this)"><kbd>H</kbd>
+            <span class="sound">ride</span>
+          </div>
+           <div class="key" data-key="106" onclick="cclick(this)"><kbd>J</kbd>
+            <span class="sound">snare</span>
+          </div>
+           <div class="key" data-key="107" onclick="cclick(this)"><kbd>K</kbd>
+            <span class="sound">tom</span>
+          </div>
+           <div class="key" data-key="108" onclick="cclick(this)"><kbd>L</kbd>
+            <span class="sound">tink</span>
+          </div>
+       </div>  
+                                            <!-- this is the sounds files -->
+
+<audio data-key="97" src="sounds/clap.mp3"></audio>
+<audio data-key="115" src="sounds/hihat.mp3"></audio>
+<audio data-key="100" src="sounds/soundreality-kick-drum-acoustic-sample-455285.mp3"></audio>
+<audio data-key="102" src="sounds/freesound_community-open-hat-snake-100639.mp3"></audio>
+<audio data-key="103" src="sounds/boom.wav"></audio>
+<audio data-key="104" src="sounds/nec_thedev-ride-283747.mp3"></audio>
+<audio data-key="106" src="sounds/soundreality-snare-drum-acoustic-sample-455287.mp3"></audio>
+<audio data-key="107" src="sounds/freesound_community-tom1-short-47951.mp3"></audio>
+<audio data-key="108" src="sounds/tink.wav"></audio>
+       
+       
+
+    <!-- js bootstrap jquery -->
+    <script src="js/jquery.min.js"></script>
+    <!-- js bootstrap main-->
+    <script src="js/bootstrap.bundle.min.js"></script>
+    <!-- js wow min animate -->
+    <script src="js/wow.min.js"></script>
+    <!-- activate js wow-->
+    <script>
+      new WOW().init();
+    </script>
+    <!-- main js -->
+    <script src="js/main.js"></script>
+  </body>
+</html>

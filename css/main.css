@@ -1,0 +1,71 @@
+                                   /* first the whole document and body */
+* {
+  margin: 0px;
+  padding: 0px;
+  box-sizing: border-box;
+  font-family: sans-serif;
+}
+body {
+  background-image: url(../img/drum-drum.jpg);
+  min-height: 100vh;
+  background-size: cover;
+  background-position: center;
+}
+
+                                  /* second the box of notes and the button */
+.messages {
+  border: 3px dashed rgb(28, 27, 27);
+  width: 350px;
+  padding: 5px;
+  margin: 10px;
+  background-color: rgb(161, 151, 151);
+  text-align: center;
+  position: absolute;
+  left: 900px;
+  top: 0px;
+  opacity: 0;
+  transition: opacity 0.1s ease;
+  pointer-events: none;
+}
+.messages.show {
+  opacity: 1;
+  pointer-events: auto;
+}
+#shownote{
+  position: absolute;
+ left: 62px;
+    top: 48px;
+}
+                                       /* the buttons sounds */
+.keys{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+}
+.key{
+  border: 3px solid rgb(255, 255, 255);
+  border-radius: .5rem;
+  margin: 1rem;
+  font-size: 1.5rem;
+  padding: 1rem .5rem;
+  transition: all .07s ease;
+  width: 100px;
+  text-align: center;
+  color: white;
+  background: rgba(0, 0, 0, 0.625);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  box-shadow: 3px 3px 3px rgb(108, 101, 101);
+}                                       
+.key kbd {
+  text-shadow: 0 0 3px rgb(108, 101, 101);
+  box-shadow: -3px 3px 3px rgb(108, 101, 101);
+}
+.key.playing {
+  transform: scale(1.1);
+  border-color: #ffc600;
+  box-shadow: 0 0 20px #ffc600; /* Increased glow */
+  background: rgba(0, 0, 0, 0.8);
+}
